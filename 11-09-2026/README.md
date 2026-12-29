@@ -29,7 +29,7 @@
 
     <h2>Iframe</h2>
 
-    <iframe src="https://spreadsheets600.buzz" width="600" height="300" title="W3Schools Website"></iframe>
+    <iframe src="https://spreadsheets600.xyz" width="600" height="300" title="W3Schools Website"></iframe>
 
 
     <h2>Form Validation</h2>
